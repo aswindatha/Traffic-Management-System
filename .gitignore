@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+venv/
+.env
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large model files
+*.pt
+*.zip
+
+# Python installer
+*.exe
+
+# Video files
+*.mp4
+
+# Violation logs (generated at runtime)
+violations.csv
